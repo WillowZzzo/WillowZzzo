@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26394d"/><stop offset="1" stop-color="#729087"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff3ac" stop-opacity=".9"/><stop offset="1" stop-color="#fff3ac" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="128" height="128" rx="13"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="128" height="128" fill="url(#sky)"/>
+    <circle cx="92" cy="29" r="12" fill="#f5e8bd"/>
+    <circle cx="97" cy="24" r="12" fill="#35495a"/>
+    <path d="M0 88 Q22 50 53 77 T128 59 V128 H0Z" fill="#526e6e"/>
+    <path d="M0 99 Q26 79 52 96 T128 82 V128 H0Z" fill="#344f53"/>
+    <path d="M0 113 Q29 101 59 112 T128 103 V128 H0Z" fill="#293e43"/>
+    <g fill="#f8e7a2">
+      <circle cx="25" cy="47" r="1"/><circle cx="52" cy="23" r="1"/><circle cx="70" cy="52" r="1.2"/><circle cx="107" cy="64" r="1"/>
+    </g>
+    <g fill="url(#glow)">
+      <circle cx="24" cy="84" r="12"/><circle cx="60" cy="72" r="14"/><circle cx="90" cy="97" r="12"/><circle cx="112" cy="85" r="9"/>
+    </g>
+    <g fill="#fff5c3">
+      <circle cx="24" cy="84" r="2"/><circle cx="60" cy="72" r="2.2"/><circle cx="90" cy="97" r="2"/><circle cx="112" cy="85" r="1.5"/>
+    </g>
+  </g>
+</svg>
