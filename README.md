@@ -1,3 +1,3 @@
-### Hi, I am Willow ^^.
+### Hi, I'm Willow ^^.
 
 *Good morning, and in case I don't see you, good afternoon, good evening, and good night!*
